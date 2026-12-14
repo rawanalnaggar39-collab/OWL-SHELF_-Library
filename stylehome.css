@@ -1,0 +1,327 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    font-family: 'Inter', 'Cairo', sans-serif;
+    background-color:#e2d8cc ;
+}
+header{
+    width: 100%;
+    display: flex;
+    background-color:#e2d8cc ;
+    flex-direction: column;
+}
+.logo{
+    width : 100%;
+    height: auto;
+    display: flex;
+    padding-left: 20%;
+}
+.logo img{
+    width: auto;
+    display: flex;
+    object-fit: cover;
+    height: 70px;
+}
+.container3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.navpar{
+    background-color: #780314;
+    width: 60%;
+    height: 40px;
+    display: flex;
+    padding: 10px 15px;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+    border: #780314;
+    border-radius: 10px;
+}
+.navpar a{
+   color: #e2d8cc;
+    text-decoration: none;
+    text-align: center;
+    font-weight: bold;
+    padding : 5px;
+}
+.navpar a:hover{
+    color:#780314;
+    background-color: #e2d8cc;
+    padding : 5px;
+    border-color:#e2d8cc;
+    border-radius: 5px;
+}
+.cont img {
+    width: 80px;
+    height: auto;
+    position: fixed;
+    bottom: 6%;
+    left: 4%;
+    background-color: #ebe7e2;
+    border-radius: 50px;
+    border-bottom-left-radius: 4px;
+    border: 2px solid #780014;
+}
+
+
+.today-book{
+    width: 60%;
+    height: 550px;
+    display: flex;
+    margin : 20px auto;
+    flex-direction: column;
+    background-color: #ebe7e2;
+    justify-content: center;
+    border: 2px;
+    border-color: #ebe7e2;
+    border-style: solid;
+    border-radius: 15px;
+    padding: 20px;
+    align-items: center;
+}
+.today-book h4 {
+    font-family:  'Inter', 'Cairo', sans-serif;
+    color: #780314;
+    text-align: left;
+    padding-top: 18px;
+    padding-left: 35px;
+    font-size: 35px;
+
+}
+.tbook {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 90%;
+    padding: 10px;
+    flex-wrap: wrap;
+}
+.tbook img{
+    width: 40%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    object-fit: cover;
+}
+.cap{
+    width: 60%;
+    max-height: 450px;
+    text-align: left;
+    padding: 10px 5px  10px  20px;
+    overflow-y: auto;
+    box-sizing: border-box;
+    
+}
+.cap p{
+    font-family:'Inter', sans-serif;
+    font-size: 17px;
+    padding-bottom: 12px;
+}
+.cap h5{
+    font-family: 'Lora', serif;
+    font-size: 20px;
+    padding-bottom: 10px;
+}
+.gray{
+    color:gray;
+}
+.cap a{
+    background-color: #780314;
+    color: #e2d8cc;
+    text-decoration: none;
+    display: flex;
+    width:70px;
+    height: 45px;
+    border: 2px;
+    padding: 20px;
+    border-color: #780314;
+    border-style: solid;
+    border-radius: 15px;
+    font-weight: bold;
+    font-size: 15px;
+    justify-content: center;
+    align-items: center;
+}
+
+.cata{
+    width:100%;
+    height: auto;
+    display: flex;
+    padding: 10px 15px;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+.cata p{
+    color: #780314;
+    text-decoration: none;
+    display: flex;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 23px;
+
+}
+.cata a {
+    color: #e2d8cc;
+    background-color: #780014;
+    text-decoration: none;
+    display: flex;
+    border: 2px;
+    padding: 15px;
+    border-color: #780314;
+    border-style: solid;
+    border-radius: 15px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 10px;
+}
+.cata a:hover{
+    color:#780314;
+    background-color:#e2d8cc ;
+    
+}
+.mostp{
+    padding-left: 80px;
+    padding-right: 30px;
+}
+.mostpop{
+    width:100%;
+    background-color: #e2d8cc;
+    display: flex;
+    justify-content: center;
+    gap:30px;
+    flex-wrap:wrap;
+    flex-direction: row;
+    padding: 40px 50px;
+    align-items: center;
+}
+.card {
+    background-color: #e2d8cc;
+    width: 200px;
+    color: rgb(66, 14, 25);
+    margin: 10px;
+    padding: 5px;
+    border: 3px solid rgb(132, 27, 46);
+    border-radius: 20px 0px 20px 0px;
+    }
+
+.card:hover {
+    box-shadow: 0 15px 25px rgba(51, 11, 23, 1);
+    
+    }
+.card img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border:#e2d8cc 2px;
+    border-radius: 10px;
+    border-radius: 20px 0px 20px 0px;
+    }
+.card p{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    padding-bottom: 5px;
+}
+.card .ar{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+    
+}
+.card .cat{
+    color: gray;
+}
+.card a{
+    color:#780314;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer1{
+    display: flex;
+    justify-content: center;
+}
+.footer2{
+    color: #F4EDE3;
+    background-color: #780314;
+    width: 60%;
+    height: 40px;
+    display: flex;
+    padding: 10px 15px;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+    border: #780314;
+    border-radius: 10px;
+}
+
+@media(max-width: 800px) {
+    .logo {
+        padding-left: 0%;
+    }
+    .navpar{
+    background-color: #780314;
+    width: 100%;
+    height: auto;
+    gap: 20px;
+    border: #780314;
+    border-radius: 10px;
+    }
+    .navpar a{
+        font-size: 15px;
+    }
+    .navpar a:hover{
+        color:#e2d8cc;
+        background-color: #780014;
+        text-decoration: underline;
+    }
+    .today-book{
+        width:95%;
+        height: auto;
+        display: flex;
+        justify-content: flex-start;
+    }
+    .tbook{
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+    .tbook img{
+        width: 95%;
+        height: 550px;
+    }
+    .cap{
+        width:95%;
+        padding:2.5px;
+    }
+    .cata {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .cata p {
+        width: 100%;
+        padding: 5px;
+        font-size: 20px;
+    }
+    .footer2{
+        width: 100%;
+    }
+}
+
+
+
+
